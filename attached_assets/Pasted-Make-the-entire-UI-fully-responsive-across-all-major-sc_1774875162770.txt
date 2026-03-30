@@ -1,0 +1,104 @@
+Make the entire UI fully responsive across all major screen sizes without changing the existing theme, branding, or functionality.
+
+Goal:
+Audit the whole frontend and update the layout/components so the app works cleanly on:
+- mobile phones
+- large phones
+- tablets
+- small laptops
+- laptops
+- desktops
+- wide screens
+
+Important:
+- Do not redesign the app from scratch
+- Keep the current dark fintech/iDigitalZone visual style
+- Keep all pages, routes, data binding, and functionality intact
+- Only improve responsiveness, spacing, sizing, wrapping, and layout behavior
+- Do not break any existing working logic
+
+Apply responsive improvements globally to:
+- navbar
+- sidebar
+- dashboard pages
+- auth page
+- wallet page
+- services page
+- subscriptions page
+- my network page
+- cards
+- forms
+- buttons
+- tabs
+- tables/lists
+- modals
+- search bars
+- stat sections
+- action rows
+
+Responsive requirements:
+1. Use a mobile-first responsive approach
+2. Add proper breakpoints for:
+- 320px
+- 375px
+- 425px
+- 640px
+- 768px
+- 1024px
+- 1280px
+- 1440px+
+
+3. Fix common issues across the app:
+- no horizontal overflow
+- no content cut-off
+- no overlapping cards/buttons/text
+- no broken grids
+- no oversized paddings on mobile
+- no tiny tap targets on mobile
+- no unreadable text on small screens
+- no cramped layouts on tablets
+- no huge empty spaces on desktop
+
+4. Layout behavior:
+- Desktop: keep multi-column layouts where suitable
+- Tablet: reduce columns and rebalance spacing
+- Mobile: stack sections vertically
+- Sidebar should become collapsible/off-canvas on smaller screens if needed
+- Navbar items should wrap, collapse, or convert to a mobile menu if needed
+- Cards should resize naturally and maintain equal spacing
+- Buttons should remain usable and not overflow their containers
+
+5. Forms:
+- Inputs should be full width on mobile
+- Form groups should stack properly
+- Labels and buttons should scale well
+- Auth forms should remain centered and usable on all devices
+
+6. Tables/lists/cards:
+- Convert wide rows into stacked card layouts on small screens where needed
+- Ensure transaction/history/network items remain readable on mobile
+- Maintain proper spacing and alignment
+
+7. Typography and spacing:
+- Use responsive font sizes
+- Use responsive padding/margins/gaps
+- Headings should scale down gracefully on smaller devices
+- Maintain visual hierarchy across all breakpoints
+
+8. Buttons and controls:
+- Ensure buttons do not overflow
+- Keep touch-friendly heights on mobile
+- Tabs/chips should wrap cleanly on smaller screens
+- Icon + text buttons should remain aligned
+
+9. Technical expectations:
+- Refactor shared layout/components where needed
+- Use proper responsive classes/utilities/media queries
+- Remove hardcoded widths/heights that break responsiveness
+- Prefer max-width, min-width, flex-wrap, grid responsiveness, and fluid sizing
+- Make images/icons/media scale correctly
+- Keep code clean and maintainable
+
+10. Final task:
+Go through the full app and fix all responsive issues page by page.
+Return the full code updates needed to make the UI responsive and polished on every major device size.

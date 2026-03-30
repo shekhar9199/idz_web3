@@ -1,0 +1,66 @@
+Redesign the entire app UI in dark mode to achieve a modern, premium SaaS look:
+
+CORE THEME:
+- Replace pure black with deep navy/charcoal (#0B0F19 or #0F172A)
+- Use layered surfaces:
+  - Background: #0B0F19
+  - Cards: #111827 / #1A2332
+  - Elevated cards: slightly lighter with soft glow
+- Add subtle global gradient background (dark blue → black → teal tint)
+
+VISUAL IMPROVEMENTS:
+- Add soft borders to all cards (1px rgba(255,255,255,0.06))
+- Use smooth shadows instead of hard contrast
+- Increase border-radius (16px–24px) for modern feel
+- Add spacing between sections (more padding, less clutter)
+
+COLORS & GRADIENTS:
+- Use controlled gradients (not too bright):
+  - Teal → Blue
+  - Purple → Indigo
+  - Orange → Amber (muted)
+- Reduce saturation of all current bright cards
+- Add subtle glow effect only on important elements (wallet, CTA)
+
+TYPOGRAPHY:
+- Headings: pure white (#FFFFFF)
+- Primary text: gray-200
+- Secondary text: gray-400
+- Labels: gray-500
+- Increase font weight for headings (600–700)
+
+SIDEBAR:
+- Apply glassmorphism (blur + transparent dark)
+- Add active item highlight:
+  - Gradient background + left glowing border
+- Add hover animation (smooth background fade)
+- Improve icon visibility (slightly brighter than text)
+
+CARDS & COMPONENTS:
+- Add hover interaction:
+  - scale(1.02)
+  - soft glow shadow
+- Use consistent icon container style (rounded + subtle bg)
+- Make all cards same height alignment
+
+BUTTONS:
+- Use gradient buttons (teal/blue primary)
+- Add hover glow + slight lift effect
+- Secondary buttons = outline with soft hover fill
+
+HERO SECTION FIX:
+- Reduce heavy glow behind chart
+- Add blur overlay to balance brightness
+- Improve text contrast (less faded text)
+- Align spacing between text and image
+
+CONSISTENCY:
+- Use one design system:
+  - Same border radius
+  - Same spacing scale
+  - Same color palette
+- Remove random colors and unify theme
+
+GOAL:
+Make the UI look like a premium SaaS dashboard (inspired by Stripe, Linear, Vercel)
+Clean, soft, modern, and visually balanced — not overly dark or overly glowing

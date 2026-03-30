@@ -1,0 +1,59 @@
+Update the Services page with these exact changes:
+
+1. Keep only Meta Ads Setup on the Services page
+- Remove all OTT/app subscription cards from the Services page
+- Remove:
+  - YouTube Premium
+  - Amazon Prime
+  - Sony LIV
+  - Zee5
+  - and any other subscription/app-based service cards
+- Show only the Meta Ads Setup service card
+
+2. Reason for change
+- App subscriptions are already defined and handled in the Subscriptions section/page
+- The Services page should now represent only actual service offerings, not subscription products
+
+3. Update page content
+- Keep page title as either:
+  - “Services” with only Meta Ads Setup shown
+  OR
+  - rename the section/title to “Meta Ads Setup”
+Choose the cleaner option based on the current layout, but only Meta Ads Setup should remain visible
+
+4. Layout adjustment
+- Since only one card will remain, redesign the layout so it does not look empty or broken
+- Make the Meta Ads Setup card larger and more premium
+- Center it nicely or give it a balanced single-service layout
+- Ensure spacing looks intentional and professional
+
+5. Meta Ads Setup card improvements
+- Keep the existing dark fintech theme
+- Make the card look more premium and detailed
+- Suggested content:
+  - Title: Meta Ads Setup
+  - Subtitle: Business Growth
+  - Description: Facebook & Instagram ad campaigns to grow your business reach and engagement
+  - Features:
+    - Campaign Setup
+    - Audience Targeting
+    - Performance Reports
+  - Price: ₹499/week
+  - CTA button: Order Now
+- You can enhance this card visually so it fills the space better
+
+6. Do not move subscription products here
+- Subscription products must remain only in the Subscriptions page/section
+- Services page should be focused only on service-based offerings
+
+7. Technical requirements
+- Remove only the subscription cards from Services
+- Keep routing and navigation intact
+- Do not break the sidebar or top navbar
+- Keep responsiveness intact for desktop, tablet, and mobile
+- Clean up any unused data arrays/imports related to removed cards if needed
+
+Final result:
+- Services page should show only Meta Ads Setup
+- Subscription products should no longer appear here
+- Page should still look polished, balanced, and production-ready

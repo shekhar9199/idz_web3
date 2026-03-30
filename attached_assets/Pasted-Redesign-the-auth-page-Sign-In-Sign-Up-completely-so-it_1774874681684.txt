@@ -1,0 +1,147 @@
+Redesign the /auth page (Sign In / Sign Up) completely so it looks premium, modern, and polished, while matching the existing iDigitalZone dark fintech theme.
+
+Important:
+- Keep the top navbar/header intact
+- Redesign only the main auth page content area
+- Keep all existing login/signup functionality working
+- Preserve current form logic, validation, tab switching, and submit handlers
+- Do not break routing or authentication flow
+- Make it fully responsive for desktop, tablet, and mobile
+
+Main goal:
+The current Sign In / Sign Up page feels too plain and basic.
+I want it redesigned into a premium auth experience that feels trustworthy, production-ready, and visually impressive.
+
+Theme/style direction:
+- Deep dark navy background
+- Dark glassy / premium card surfaces
+- Teal/cyan as primary accent
+- Subtle blue glow / gradient accents
+- Large rounded corners
+- Elegant shadows
+- Thin borders
+- Clean typography
+- High contrast text
+- Smooth transitions and hover/focus states
+
+Overall layout:
+Create a more premium 2-column auth layout on desktop:
+- Left side: branding / marketing / trust section
+- Right side: auth form card
+On tablet/mobile:
+- stack vertically into a clean single-column layout
+
+1. Left branding / intro panel
+Add a premium side section that includes:
+- iDigitalZone branding
+- Strong headline like: “Grow digitally with premium services”
+- Short supporting text about digital services / subscriptions / referrals / secure dashboard access
+- Optional trust bullets:
+  - Secure access
+  - Fast onboarding
+  - Premium services
+  - Trusted support
+- Optional subtle abstract illustration, gradient glow, or dashboard-style graphic
+- This panel should make the page feel premium, not empty
+
+2. Right auth card
+Redesign the auth card to feel much more polished:
+- Keep Login / Sign Up switching
+- Make the card more elegant with better padding and spacing
+- Improve header area inside the card:
+  - small logo/icon badge
+  - title like “Welcome back” for Login
+  - title like “Create your account” for Sign Up
+  - supporting subtitle
+- Keep the existing form fields, but style them much better
+
+3. Login / Sign Up tab switcher
+Redesign the Login / Sign Up toggle into a premium segmented control:
+- Better active state
+- Smooth transitions
+- Clear visual hierarchy
+- Integrated with the card, not looking flat/basic
+
+4. Form fields redesign
+Improve all inputs:
+- Better height and padding
+- Rounded corners
+- Better focus states
+- Better placeholder styling
+- Subtle border/glow on focus
+- Improved spacing between labels and inputs
+- Make fields look modern and premium
+
+Fields to support:
+Login:
+- Email
+- Password
+
+Sign Up:
+- Full Name
+- Email
+- Phone Number
+- Password
+- Referral Code (optional)
+
+5. CTA button redesign
+Redesign submit buttons:
+- Login button
+- Create Account button
+Make them feel premium:
+- Strong teal/cyan button
+- Better height and typography
+- Subtle hover / active effect
+- Full-width and polished
+
+6. Additional auth UX improvements
+Add optional small UI enhancements:
+- Show/hide password toggle
+- “Forgot Password?” link on login
+- “Already have an account?” / “Don’t have an account?” text below form
+- Small terms/privacy text under signup
+- Better inline validation/error styling
+- Better loading state on submit
+
+7. Background improvements
+The page background should feel intentional and premium:
+- subtle radial glows
+- soft grid/gradient effect
+- not too noisy
+- keep it clean and high-end
+
+8. Trust / conversion section
+Optionally add small trust badges or micro-copy like:
+- Secure Login
+- Fast Access
+- Trusted by users
+- Encrypted authentication
+
+9. Responsive behavior
+Desktop:
+- 2-column layout, visually balanced
+Mobile:
+- collapse into a centered single card layout
+- branding section can shrink into a smaller top intro block
+- keep spacing clean and buttons easy to tap
+
+10. Technical requirements
+- Reuse current auth logic and handlers
+- Do not change backend/auth API behavior
+- Do not break current input bindings
+- Keep code clean and maintainable
+- Refactor into reusable UI sections/components if needed
+- Preserve dark mode/theme consistency with the rest of the site
+
+Design feel reference:
+Think premium SaaS/fintech authentication page:
+clean, sleek, dark, trustworthy, slightly luxurious, and production-ready.
+
+Final expected result:
+- A much better Sign In / Sign Up page
+- Premium 2-column auth layout
+- Better form card
+- Better tab switcher
+- Better inputs and buttons
+- Better spacing, hierarchy, and visual polish
+- Responsive and fully functional

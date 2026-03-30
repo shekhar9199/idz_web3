@@ -1,0 +1,76 @@
+Redesign my existing website UI into a modern, premium SaaS-style landing page while keeping all current features and functionality exactly the same.
+
+Tech Stack:
+- React (no change)
+- Tailwind CSS (use for styling)
+
+Requirements:
+
+1. Overall Design:
+- Clean, modern SaaS UI (similar to Stripe/Notion style)
+- Use gradient backgrounds (teal-based)
+- Use glassmorphism (blur + transparency) for cards
+- Rounded corners (12px–20px)
+- Soft shadows and smooth transitions
+
+2. Header/Navbar:
+- Sticky navbar
+- Logo on left, menu items in center (Home, Services, Pricing, About, Contact)
+- Add a highlighted CTA button: "Get Started"
+- Add hover effects and smooth underline animation
+
+3. Hero Section:
+- Split layout (left text, right image)
+- Big bold headline
+- Subheading
+- Two buttons:
+  - Primary: Get Started
+  - Secondary: View Demo
+- Add app/dashboard preview image on right
+- Add subtle animation (fade/slide)
+
+4. Features Section:
+- Create feature cards with icons
+- Add hover lift effect
+- 3–4 columns layout
+- Each card should have title + short description
+
+5. Stats Section:
+- Add animated counters (e.g., 500+, 98%, 24/7)
+- Include icons above each stat
+- Center aligned
+
+6. Pricing Section:
+- 3 pricing cards (Basic, Pro, Enterprise)
+- Highlight "Pro" plan
+- Add "Most Popular" badge
+- Add monthly/yearly toggle (UI only if logic exists)
+
+7. App Preview Section:
+- Add image or carousel showing app screens
+
+8. Testimonials Section:
+- Add user reviews with avatar, name, and rating
+
+9. CTA Section:
+- Full-width banner with strong call-to-action
+- Button: "Start Now"
+
+10. Footer:
+- Add links, copyright, social icons
+
+11. Animations:
+- Add smooth hover effects
+- Add scroll animations (use AOS or Framer Motion)
+
+12. Responsiveness:
+- Fully responsive (mobile + tablet + desktop)
+
+IMPORTANT:
+- Do NOT break any existing functionality
+- Do NOT change backend logic or API calls
+- Only improve UI/UX and layout
+- Keep code clean and modular (components)
+
+Goal:
+Make the website look like a high-quality startup landing page with modern UI and smooth UX.

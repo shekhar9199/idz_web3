@@ -1,0 +1,134 @@
+Redesign my Wallet page to look more premium, modern, and professional while keeping the existing dark fintech theme of the site.
+
+Context:
+- Current brand/site name: iDigitalZone
+- Existing theme: dark navy background with teal/cyan accent
+- This page is inside the dashboard layout with left sidebar and top navbar already present
+- Keep the design clean, high-end, and trustworthy like a modern fintech/admin dashboard
+- Do not make it overly flashy
+- Keep it responsive for desktop, tablet, and mobile
+
+Design goals:
+- Make the wallet page feel like a real financial dashboard
+- Improve hierarchy, spacing, card design, typography, and transaction list
+- Use subtle gradients, soft glows, rounded cards, thin borders, and elegant shadows
+- The page should feel premium and polished
+
+Use this color direction:
+- Background: very dark navy
+- Surface cards: dark blue/slate
+- Accent: teal / cyan
+- Text primary: near white
+- Text secondary: muted blue-gray
+- Success: soft green
+- Debit/error: muted red
+- Borders: very subtle translucent light borders
+
+Wallet page structure:
+1. Page header
+- Title: Wallet
+- Subtitle: Manage your balance, rewards, and transactions
+- Add a back arrow on the left if needed
+- Add one primary button on the right: Add Money
+
+2. Main wallet summary card
+Create one premium hero card with:
+- Available Balance
+- Digi Coins
+- Pending Balance or Locked Balance
+- Small note like “Last updated just now”
+- Add subtle background glow or abstract finance-style shapes
+- Make the balance the strongest visual element
+
+3. Quick action cards
+Below the main summary card, add 4 action cards:
+- Add Money
+- Withdraw
+- Redeem Coins
+- Transfer
+Each card should have:
+- Icon
+- Title
+- Short description
+- Hover effect
+- Clean equal sizing
+
+4. Wallet insights row
+Add small stat cards for:
+- Total Credited This Month
+- Total Spent This Month
+- Rewards Earned
+- Successful Transactions
+Each stat card should be compact and premium
+
+5. Recent transactions section
+Make this a full polished card with:
+- Title: Recent Transactions
+- Subtitle: Your latest wallet activity
+- “View All” action on the right
+- Filter tabs or pills: All, Credits, Debits, Rewards
+- Transaction rows with:
+  - icon/avatar
+  - transaction title
+  - date and time
+  - status badge like Completed / Pending
+  - amount aligned right
+- Credit amounts in green
+- Debit amounts in red
+- Nice hover state for rows
+- Empty state if no transactions
+
+6. Payment methods / wallet info side card
+Add a side card or lower section with:
+- Linked UPI status
+- Linked bank status
+- Add new payment method button
+- Small secure payments note
+
+7. Footer micro info
+Add small trust indicators like:
+- Safe & Secure Payments
+- Encrypted transactions
+- 24/7 support
+
+UX requirements:
+- Maintain consistent spacing and padding
+- Use rounded corners around 18px to 24px
+- Use subtle shadows, not harsh
+- Ensure text contrast is accessible
+- Add smooth hover and transition effects
+- Keep layout aligned with current dashboard shell
+- Do not break the sidebar/top nav layout
+
+Technical requirements:
+- Keep existing functionality working
+- Reuse existing wallet data if already available
+- If data is static for now, create clean dummy sample data
+- Refactor the wallet page into clean reusable components if needed
+- Use semantic structure and clean code
+- Make sure the design is responsive
+- Do not change unrelated pages
+
+Important:
+- Replace the current simple wallet card and plain action cards with a much more premium version
+- Reduce empty feeling on the page
+- Make the page look production-ready
+- Keep it professional, minimal, and fintech-style
+- Do not overuse bright gradients
+
+Sample content to show:
+- Available Balance: ₹1,240.00
+- Digi Coins: 320
+- Pending Balance: ₹150.00
+
+Sample transactions:
+1. Admin wallet credit — Completed — +₹500.00
+2. Coin redemption — Completed — -₹120.00
+3. Cashback reward — Completed — +20 Coins
+4. Service purchase — Pending — -₹300.00
+
+Deliverables:
+- Update the wallet page UI fully
+- Improve styling and component structure
+- Return the full code changes needed
+- Make it look significantly better than the current version

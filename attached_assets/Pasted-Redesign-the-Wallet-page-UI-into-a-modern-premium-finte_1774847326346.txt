@@ -1,0 +1,158 @@
+Redesign the Wallet page UI into a modern, premium fintech-style interface while keeping all existing functionality unchanged.
+
+Tech Stack:
+- React
+- Tailwind CSS
+
+IMPORTANT:
+- Do NOT change any logic, API calls, or data flow
+- Only improve UI/UX and layout
+- Keep all features the same
+
+----------------------------------
+
+1. Overall Design:
+- Use clean dark theme (match dashboard)
+- Improve spacing, alignment, and hierarchy
+- Use soft shadows, rounded-xl (16px), and smooth transitions
+- Reduce empty space and center content properly
+
+----------------------------------
+
+2. Header Section:
+- Add proper page header:
+  - Title: "Wallet"
+  - Subtitle: "Manage your balance and transactions"
+- Align left with back arrow
+- Add spacing below header
+
+----------------------------------
+
+3. Wallet Balance Card (MAJOR UPGRADE):
+
+Current issue:
+- Looks flat and stretched
+
+Fix:
+- Convert into premium glass/gradient card
+- Split into 2 sections:
+  - Left: Balance
+  - Right: Coins
+
+Style:
+- bg-gradient-to-br from-teal-600 to-teal-400
+- rounded-2xl
+- shadow-lg
+- padding: p-6 or p-8
+
+Add:
+- Label (small text)
+- Big bold amount (₹1.00)
+- Subtext (Available balance)
+- Add icons inside soft circular background
+- Add subtle background pattern (blur circles optional)
+
+----------------------------------
+
+4. Action Buttons (Add Money / Redeem / Invite):
+
+Current issue:
+- Cards feel dull and disconnected
+
+Fix:
+- Convert into modern action cards or buttons
+
+Style:
+- bg-slate-800
+- rounded-xl
+- p-4
+- flex column center
+- icon on top
+- label below
+
+Add:
+- hover:scale-105
+- hover:shadow-lg
+- transition-all
+
+Make spacing equal and aligned (grid layout)
+
+----------------------------------
+
+5. Invite Banner (IMPORTANT):
+
+Current issue:
+- Too large and not aligned well
+
+Fix:
+- Make it compact and premium banner
+
+Style:
+- gradient (purple)
+- rounded-xl
+- flex justify-between items-center
+- padding p-4
+
+Add:
+- left: icon + text
+- right: arrow or CTA button
+
+----------------------------------
+
+6. Add NEW Section (VERY IMPORTANT):
+
+Add "Recent Transactions" section below:
+
+- Card container (bg-slate-900, rounded-xl, p-4)
+- Show:
+  - Transaction name
+  - Date
+  - Amount (+/-)
+- Add divider between items
+- Add "No transactions yet" empty state
+
+----------------------------------
+
+7. Add Small Trust Indicator:
+
+Below everything:
+- "🔒 Safe & Secure Payments"
+- Small, centered, subtle text (text-gray-400)
+
+----------------------------------
+
+8. Improve Layout:
+
+- Use max-width container (max-w-4xl mx-auto)
+- Add vertical spacing (space-y-6)
+- Align everything properly
+
+----------------------------------
+
+9. Animations:
+
+- Add hover effects on cards
+- Add smooth transitions (duration-300)
+- Optional: fade-in animation
+
+----------------------------------
+
+10. Colors:
+
+- Balance card: teal gradient
+- Coins: yellow/orange accent
+- Actions: dark cards with colored icons
+- Invite: purple gradient
+
+----------------------------------
+
+11. Responsiveness:
+
+- Stack everything on mobile
+- Buttons become full width
+- Maintain spacing
+
+----------------------------------
+
+Goal:
+Make the wallet page look like a professional fintech product with clean layout, strong visual hierarchy, and modern UI.

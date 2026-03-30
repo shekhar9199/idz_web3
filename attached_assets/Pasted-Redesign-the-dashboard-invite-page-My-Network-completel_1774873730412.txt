@@ -1,0 +1,181 @@
+Redesign the /dashboard/invite page (“My Network”) completely so it looks premium, modern, and much more polished, while keeping the existing dashboard shell intact.
+
+Important:
+- Keep the sidebar and top navbar unchanged
+- Redesign only the main “My Network” page content area
+- Keep all existing functionality/data flow intact
+- Do not break tabs, copy/share actions, sponsor ID logic, network list, or earnings data
+- Maintain responsiveness for desktop, tablet, and mobile
+
+Theme/style direction:
+- Match the current iDigitalZone dark fintech/dashboard theme
+- Deep navy background
+- Dark card surfaces
+- Teal/cyan primary accent
+- Use blue/purple/green accents only where they improve hierarchy
+- Large rounded cards
+- Elegant shadows
+- Thin subtle borders
+- Cleaner spacing, better typography, and stronger visual hierarchy
+- Make it feel premium and production-ready
+
+Main goal:
+The My Network page currently feels functional but visually basic.
+I want it redesigned into a premium referral/network dashboard with:
+- a better hero profile card
+- better sponsor/share section
+- cleaner tab switcher
+- better commission section
+- better empty state
+- better My Earning tab UI
+- stronger layout and spacing overall
+
+Page sections to redesign:
+
+1. Page header
+Create a better header area for:
+- Title: My Network
+- Subtitle: Manage your referrals, sponsor ID, earnings, and network growth
+- Keep optional back arrow if already present
+- Add better alignment and spacing
+
+2. Top profile / sponsor hero card
+Redesign the top member/admin card into a much more premium hero card.
+Keep the same information, but present it better:
+- Name
+- DE ID
+- Network count
+- Digi Points
+- Wallet balance
+- Avatar/initial badge
+- Optional subtle abstract shapes/glow in background
+
+Make this card feel like the main summary card of the page.
+
+3. Search + sponsor actions area
+Redesign the section with:
+- search field
+- sponsor ID
+- copy button
+- share button
+
+Make it more premium and cleaner:
+- Search bar should feel modern and integrated
+- Sponsor ID should be in a strong compact card
+- Copy and Share buttons should feel more polished
+- Better spacing between elements
+
+4. Tabs redesign
+Redesign the tab switcher for:
+- Network
+- My Earning
+
+It should look like a premium segmented control:
+- clear active state
+- smooth transitions
+- better spacing and visuals
+- aligned with the overall theme
+
+5. Network tab redesign
+For the Network tab, improve these sections:
+
+A. Commission Structure card
+- Make it more premium and easier to scan
+- Keep levels like Direct / 2nd Level / 3rd Level
+- Show percentage values prominently
+- Present welcome bonus/referral bonus in cleaner secondary cards
+- Improve layout, spacing, and readability
+
+B. Network stats row
+Redesign stats like:
+- Total Commission
+- Active Earners
+- Total Network
+Make them into elegant stat cards or a polished stat strip
+
+C. Register Member CTA
+Make “Register Member” a more premium CTA button/card
+- stronger but not too flashy
+- visually important
+
+D. Empty state / members list
+If there are no members:
+- redesign the empty state to look polished and intentional
+- include a better icon/illustration area
+- keep message clear and friendly
+- optional secondary hint like “Share your sponsor ID to start building your network”
+
+If members exist:
+- show them in premium list/table cards with:
+  - avatar
+  - name
+  - ID
+  - join date/status
+  - level
+  - earnings contribution if available
+
+6. My Earning tab redesign
+The My Earning tab also needs a full visual redesign while keeping the current data/functionality.
+
+Redesign these blocks:
+A. Wallet Balance card
+- Keep amount prominent
+- show history action more cleanly
+- show sub-values like Welcome / Referral / Commission in refined mini-stat cards
+
+B. Digi Points card
+- Show points and worth clearly
+- Better informational note styling
+- Make the conversion info more readable and premium
+
+C. Redeem Coins section
+- Redesign the redeem area with:
+  - better input styling
+  - better amount chips (100, 200, 500, 1000)
+  - stronger but elegant redeem button
+  - clearer helper text
+- Make this section feel like a real financial tool, not a raw form block
+
+D. Earnings history / withdrawal / related sections
+If present, make them visually consistent with the rest of the redesign
+
+7. Layout improvements
+- Improve vertical rhythm and section spacing
+- Reduce awkward empty gaps
+- Make sections feel connected but distinct
+- Use a balanced content width
+- Cards should align cleanly
+
+8. Micro interactions
+Add subtle UI polish:
+- hover states on cards/buttons
+- clean transitions
+- better button feedback
+- improved empty states
+- refined badges and pills
+
+9. Responsiveness
+- Desktop: polished multi-section dashboard layout
+- Tablet/mobile: stacked layout with strong spacing
+- Buttons and tabs should remain usable on smaller screens
+
+10. Technical requirements
+- Reuse current page logic and data bindings
+- Do not change unrelated pages
+- Keep code clean and maintainable
+- Refactor into reusable components if needed
+- Preserve existing actions, tab switching, copy/share behavior, and redeem functionality
+
+Design feel reference:
+Think: premium referral + wallet dashboard inside a dark fintech admin panel.
+It should feel organized, trustworthy, modern, and visually impressive.
+
+Final expected result:
+- A visibly redesigned My Network page
+- Better hero card
+- Better sponsor/share area
+- Better tabs
+- Better Network tab UI
+- Better My Earning tab UI
+- Better empty state and stats presentation
+- Much more premium and production-ready than the current version
